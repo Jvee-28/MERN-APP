@@ -3,5 +3,5 @@ WORKDIR /app
 COPY package.json package-lock.json* ./
 RUN npm install --production
 COPY . .
-EXPOSE 3000
-CMD ["npx","vite","preview","--port","3000","--strictPort"]
+EXPOSE 5000
+CMD ["node","src/server.js"]
